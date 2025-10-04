@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="app">
+      <div class="quiz-container">
+        <div class="home-screen" id="homeScreen">
+          <h1>Quiz App</h1>
+          <p class="subtitle">Test your knowledge with our fun quiz!</p>
+          <button class="start-btn" id="startBtn">Start Quiz</button>
+        </div>
+
+        <div class="quiz-header" id="quizHeader" style="display: none;">
+          <h1>Quiz App</h1>
+          <div class="timer-progress">
+            <div class="progress" id="progress">Question 1 of 5</div>
+            <div class="timer" id="timer">Time: 0s</div>
+          </div>
+        </div>
+
+        <div class="quiz-body" id="quizBody" style="display: none;">
+          <h2 class="question" id="question">Loading question...</h2>
+
+          <div class="options" id="options">
+            <button class="option" data-index="0">Option 1</button>
+            <button class="option" data-index="1">Option 2</button>
+            <button class="option" data-index="2">Option 3</button>
+            <button class="option" data-index="3">Option 4</button>
+          </div>
+
+          <button class="next-btn" id="nextBtn" style="display: none;">Next Question</button>
+        </div>
+
+        <div class="results" id="results" style="display: none;">
+          <h2>Quiz Complete!</h2>
+          <p class="score" id="scoreText"></p>
+          <p class="time-taken" id="timeTaken"></p>
+          <p class="accuracy" id="accuracy"></p>
+          <button class="restart-btn" id="restartBtn">Restart Quiz</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
